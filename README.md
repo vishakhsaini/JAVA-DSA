@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0045-jump-game-ii](https://github.com/vishakhsaini/JAVA-DSA/tree/master/0045-jump-game-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/vishakhsaini/JAVA-DSA/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
+| [0997-find-the-town-judge](https://github.com/vishakhsaini/JAVA-DSA/tree/master/0997-find-the-town-judge) |
 | [1352-product-of-the-last-k-numbers](https://github.com/vishakhsaini/JAVA-DSA/tree/master/1352-product-of-the-last-k-numbers) |
 | [1436-destination-city](https://github.com/vishakhsaini/JAVA-DSA/tree/master/1436-destination-city) |
 ## Dynamic Programming
@@ -36,12 +37,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0997-find-the-town-judge](https://github.com/vishakhsaini/JAVA-DSA/tree/master/0997-find-the-town-judge) |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/vishakhsaini/JAVA-DSA/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 | [1791-find-center-of-star-graph](https://github.com/vishakhsaini/JAVA-DSA/tree/master/1791-find-center-of-star-graph) |
 ## Hash Table
 |  |
 | ------- |
 | [0771-jewels-and-stones](https://github.com/vishakhsaini/JAVA-DSA/tree/master/0771-jewels-and-stones) |
+| [0997-find-the-town-judge](https://github.com/vishakhsaini/JAVA-DSA/tree/master/0997-find-the-town-judge) |
 | [1436-destination-city](https://github.com/vishakhsaini/JAVA-DSA/tree/master/1436-destination-city) |
 ## String
 |  |
