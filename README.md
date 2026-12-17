@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/vishakhsaini/JAVA-DSA/tree/master/0045-jump-game-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/vishakhsaini/JAVA-DSA/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0322-coin-change](https://github.com/vishakhsaini/JAVA-DSA/tree/master/0322-coin-change) |
+| [0518-coin-change-ii](https://github.com/vishakhsaini/JAVA-DSA/tree/master/0518-coin-change-ii) |
 | [0997-find-the-town-judge](https://github.com/vishakhsaini/JAVA-DSA/tree/master/0997-find-the-town-judge) |
 | [1352-product-of-the-last-k-numbers](https://github.com/vishakhsaini/JAVA-DSA/tree/master/1352-product-of-the-last-k-numbers) |
 | [1436-destination-city](https://github.com/vishakhsaini/JAVA-DSA/tree/master/1436-destination-city) |
@@ -17,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/vishakhsaini/JAVA-DSA/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0322-coin-change](https://github.com/vishakhsaini/JAVA-DSA/tree/master/0322-coin-change) |
 | [0337-house-robber-iii](https://github.com/vishakhsaini/JAVA-DSA/tree/master/0337-house-robber-iii) |
+| [0518-coin-change-ii](https://github.com/vishakhsaini/JAVA-DSA/tree/master/0518-coin-change-ii) |
 ## Math
 |  |
 | ------- |
@@ -82,8 +84,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/vishakhsaini/JAVA-DSA/tree/master/0322-coin-change) |
+| [0518-coin-change-ii](https://github.com/vishakhsaini/JAVA-DSA/tree/master/0518-coin-change-ii) |
 ## Complete Knapsack
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/vishakhsaini/JAVA-DSA/tree/master/0322-coin-change) |
+| [0518-coin-change-ii](https://github.com/vishakhsaini/JAVA-DSA/tree/master/0518-coin-change-ii) |
 <!---LeetCode Topics End-->
