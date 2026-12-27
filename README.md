@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/vishakhsaini/JAVA-DSA/tree/master/1352-product-of-the-last-k-numbers) |
+| [3894-traffic-signal-color](https://github.com/vishakhsaini/JAVA-DSA/tree/master/3894-traffic-signal-color) |
 ## Design
 |  |
 | ------- |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0771-jewels-and-stones](https://github.com/vishakhsaini/JAVA-DSA/tree/master/0771-jewels-and-stones) |
 | [1436-destination-city](https://github.com/vishakhsaini/JAVA-DSA/tree/master/1436-destination-city) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/vishakhsaini/JAVA-DSA/tree/master/3090-maximum-length-substring-with-two-occurrences) |
+| [3894-traffic-signal-color](https://github.com/vishakhsaini/JAVA-DSA/tree/master/3894-traffic-signal-color) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
@@ -96,4 +98,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/vishakhsaini/JAVA-DSA/tree/master/3090-maximum-length-substring-with-two-occurrences) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/vishakhsaini/JAVA-DSA/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
