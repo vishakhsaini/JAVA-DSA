@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0045-jump-game-ii](https://github.com/vishakhsaini/JAVA-DSA/tree/master/0045-jump-game-ii) |
+| [0062-unique-paths](https://github.com/vishakhsaini/JAVA-DSA/tree/master/0062-unique-paths) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/vishakhsaini/JAVA-DSA/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0322-coin-change](https://github.com/vishakhsaini/JAVA-DSA/tree/master/0322-coin-change) |
 | [0337-house-robber-iii](https://github.com/vishakhsaini/JAVA-DSA/tree/master/0337-house-robber-iii) |
@@ -22,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/vishakhsaini/JAVA-DSA/tree/master/0062-unique-paths) |
 | [1352-product-of-the-last-k-numbers](https://github.com/vishakhsaini/JAVA-DSA/tree/master/1352-product-of-the-last-k-numbers) |
 | [3894-traffic-signal-color](https://github.com/vishakhsaini/JAVA-DSA/tree/master/3894-traffic-signal-color) |
 ## Design
@@ -102,4 +104,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3894-traffic-signal-color](https://github.com/vishakhsaini/JAVA-DSA/tree/master/3894-traffic-signal-color) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/vishakhsaini/JAVA-DSA/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
