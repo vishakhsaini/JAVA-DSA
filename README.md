@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0997-find-the-town-judge](https://github.com/vishakhsaini/JAVA-DSA/tree/master/0997-find-the-town-judge) |
 | [1352-product-of-the-last-k-numbers](https://github.com/vishakhsaini/JAVA-DSA/tree/master/1352-product-of-the-last-k-numbers) |
 | [1436-destination-city](https://github.com/vishakhsaini/JAVA-DSA/tree/master/1436-destination-city) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/vishakhsaini/JAVA-DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -54,12 +55,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0771-jewels-and-stones](https://github.com/vishakhsaini/JAVA-DSA/tree/master/0771-jewels-and-stones) |
 | [0997-find-the-town-judge](https://github.com/vishakhsaini/JAVA-DSA/tree/master/0997-find-the-town-judge) |
 | [1436-destination-city](https://github.com/vishakhsaini/JAVA-DSA/tree/master/1436-destination-city) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/vishakhsaini/JAVA-DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/vishakhsaini/JAVA-DSA/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 ## String
 |  |
 | ------- |
 | [0771-jewels-and-stones](https://github.com/vishakhsaini/JAVA-DSA/tree/master/0771-jewels-and-stones) |
 | [1436-destination-city](https://github.com/vishakhsaini/JAVA-DSA/tree/master/1436-destination-city) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/vishakhsaini/JAVA-DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/vishakhsaini/JAVA-DSA/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3894-traffic-signal-color](https://github.com/vishakhsaini/JAVA-DSA/tree/master/3894-traffic-signal-color) |
 ## Directed Acyclic Graph
@@ -108,4 +111,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/vishakhsaini/JAVA-DSA/tree/master/0062-unique-paths) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/vishakhsaini/JAVA-DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
